@@ -91,11 +91,11 @@ class Vegetable(Plant):
                  harvest_season: str) -> None:
         super().__init__(name, height, age, growth_rate=2.1)
         self.harvest_season = harvest_season
-        self.nutritional_value = 0
+        self.nutritional_value = 0.5
 
     def grow(self) -> None:
         super().grow()
-        self.nutritional_value += 1
+        self.nutritional_value += 0.5
 
     def show(self) -> None:
         super().show()
